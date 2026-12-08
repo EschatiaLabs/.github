@@ -11,4 +11,6 @@ What we work on:
 - Decision models: [JevAlt](https://github.com/mertkayacs/jevalt) and [JevOss](https://github.com/mertkayacs/jevoss), small models that pick an answer and say how sure they are.
 - Local AI and open tools: [Tholos](https://github.com/mertkayacs/tholos) and [reevesagents](https://github.com/mertkayacs/reevesagents).
 
+Code for Deixis is in [EschatiaLabs/Deixis](https://github.com/EschatiaLabs/Deixis). Want to help? Search the open [good first issues](https://github.com/search?q=user%3Amertkayacs+org%3AEschatiaLabs+label%3A%22good+first+issue%22+state%3Aopen+is%3Aissue&type=issues) across our repositories.
+
 Founded by [Mert Kaya](https://mertkayacs.com) and Betül Keleş Kaya. In the founding team @demirciberk

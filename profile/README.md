@@ -14,3 +14,5 @@ What we work on:
 Code for Deixis is in [EschatiaLabs/Deixis](https://github.com/EschatiaLabs/Deixis). Want to help? Search the open [good first issues](https://github.com/search?q=user%3Amertkayacs+org%3AEschatiaLabs+label%3A%22good+first+issue%22+state%3Aopen+is%3Aissue&type=issues) across our repositories.
 
 Founded by [Mert Kaya](https://mertkayacs.com) and Betül Keleş Kaya. In the founding team @demirciberk
+
+[Google Scholar](https://scholar.google.com/citations?user=mVC2KhUAAAAJ) · [Hugging Face](https://huggingface.co/mertkayacs) · [Ollama](https://ollama.com/mertkayacs) · [GitHub](https://github.com/mertkayacs) · [LinkedIn](https://www.linkedin.com/in/mertkayacs) · [X](https://x.com/mertkayaai)

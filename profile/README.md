@@ -1,6 +1,6 @@
 # Eschatia Labs
 
-Eschatia Labs is an independent, non-profit open-source AI research lab based in Türkiye. We work remotely and
+Eschatia Labs is an independent, non-profit, international open-source AI research lab based in Türkiye. We work remotely and
 publish our preprints on
 [eschatialabs.com](https://eschatialabs.com), our models on [Hugging Face](https://huggingface.co/eschatialabs)
 and our code here and under [mertkayacs](https://github.com/mertkayacs).

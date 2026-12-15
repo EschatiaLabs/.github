@@ -5,6 +5,8 @@ publish our preprints on
 [eschatialabs.com](https://eschatialabs.com), our models on [Hugging Face](https://huggingface.co/eschatialabs)
 and our code here and under [mertkayacs](https://github.com/mertkayacs).
 
+> **Want to support us?** For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Eschatia%20Labs)**. We also accept GPU sponsorships.
+
 What we work on:
 
 - <a href="https://github.com/EschatiaLabs/localdive"><b>localdive</b></a>: The open source alternative to OpenAI Skydive. Local models see your screen, point, click, type, listen and talk back, on Windows, macOS and Linux. [localdive website](https://localdive.mertkayacs.com).
@@ -18,3 +20,11 @@ Want to help? Search the open [good first issues](https://github.com/search?q=us
 Founded by [Mert Kaya](https://mertkayacs.com) and Betül Keleş Kaya. In the founding team @demirciberk
 
 [Google Scholar](https://scholar.google.com/citations?user=mVC2KhUAAAAJ) · [Hugging Face](https://huggingface.co/mertkayacs) · [Ollama](https://ollama.com/mertkayacs) · [GitHub](https://github.com/mertkayacs) · [LinkedIn](https://www.linkedin.com/in/mertkayacs) · [X](https://x.com/mertkayaai)
+
+## Sponsors
+
+Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Eschatia%20Labs)**
+
+We need your support to share this work with the world. We also accept GPU sponsorships.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Eschatia%20Labs"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-en.svg" alt="Your logo here" width="240" height="80"></a>

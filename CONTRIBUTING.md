@@ -63,6 +63,10 @@ Common types are `feat`, `fix`, `docs`, `test`, `refactor`, `perf`, `build`, `ci
 - No binaries, archives, or minified or obfuscated code in pull requests.
 - Report security problems privately through **Report a vulnerability** on the Security tab, never in a public issue. See [SECURITY.md](https://github.com/EschatiaLabs/.github/blob/main/SECURITY.md).
 
+## No paid bounties
+
+Eschatia Labs is a non-profit. We don't offer paid bounties or paid work for contributions, and requests for payment are closed automatically.
+
 ## Code of conduct
 
 Everyone taking part follows the [Code of Conduct](https://github.com/EschatiaLabs/.github/blob/main/CODE_OF_CONDUCT.md).
